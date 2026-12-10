@@ -16,11 +16,11 @@
     "@astrojs/tailwind": "^5.0.2",
     "@fontsource-variable/inter": "^5.0.15",
     "@tailwindcss/typography": "^0.5.10",
-    "astro": "^3.5.5",
+    "astro": "^7.4.7",
     "astro-icon": "^0.8.1",
     "astro-navbar": "^2.3.0",
     "astro-seo": "^0.8.0",
-    "sharp": "^0.33.0",
+    "sharp": "^0.35.5",
     "tailwindcss": "^3.3.5"
   }
 }
